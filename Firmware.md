@@ -41,6 +41,18 @@ The allowed users in sshd_config are "shell" and "root"
 I think this is probably the most straightforward way - I'm just afraid to try it on the offchance it bricks my device.  I also am not sure if the boot image is signed in any way to make sure it hasn't been modified.  
 
 
+### Replacing root certs
+As far as I can tell, there are certificates in several places that could possibly be overwritten:
+* system's root certificates are in /system/etc/ssl/certs/cacert.pem
+* /system/etc/security/otacerts.zip appears to have ota update signing certificate
+* /system/etc/security/mac_permissions.xml has some sort of signature file, but not sure what this is used for
+
+Given that I can write anything on the filesystem, maybe we can overwrite one of these?
+
+
+
+ 
+
 
 
 # Glasses mmc / filesystems
