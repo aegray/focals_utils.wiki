@@ -1,6 +1,7 @@
 
 Terminology:
 * BlackCoral - the underlying software layer on the glasses
+* Companion - the phone app that communicates with the glasses
 * Lens - one of the main slides displayed in the glasses interface.  Clicking left or right switches between different lenses
 
 
