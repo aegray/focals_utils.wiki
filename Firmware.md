@@ -53,6 +53,10 @@ Given that I can write anything on the filesystem, maybe we can overwrite one of
 
 # Backing up the firmware
 
+https://github.com/bkerler/edl
+
+connector/backup_partitions.sh
+
 
 
  
