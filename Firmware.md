@@ -51,6 +51,10 @@ Given that I can write anything on the filesystem, maybe we can overwrite one of
 
 
 
+# Backing up the firmware
+
+
+
  
 
 
@@ -132,5 +136,17 @@ persist.sys.usb.config=none
 * teleprompter
 * unicorn
 * weather_service
+
+
+
+
+# Editing the boot image / default.prop
+
+https://forum.xda-developers.com/showthread.php?t=443994
+
+
+
+
+
 
 
